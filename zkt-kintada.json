@@ -29,7 +29,10 @@
  "license": {
   "text": "CC0 1.0"
  },
- "translation": "",
+ "translation": {
+  "count": 48,
+  "note": "AI による現代語訳"
+ },
  "blocks": [
   {
    "id": "zkt-kintada-0001",
@@ -716,7 +719,7 @@
   "blocks": 48,
   "chars": 1119,
   "poems": 48,
-  "yaku": 0,
+  "yaku": 48,
   "editions": 1,
   "updated": "2026-11-01",
   "updated_at": "2026-11-01T21:24:37+09:00"
